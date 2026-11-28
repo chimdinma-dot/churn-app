@@ -47,7 +47,7 @@ customer as likely to leave, it is correct about __% of the time
 is about to leave costs the business more than a false alarm.
 
 ## Live App
-https://your-app-link.streamlit.app
+https://churn-app-1.streamlit.app
 
 ## How the App Works
 Enter the customer's tenure, contract type and monthly charges, then click
